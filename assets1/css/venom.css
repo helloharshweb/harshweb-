@@ -1,0 +1,16 @@
+/* Venom button: sits on top of the existing "Let's talk" buttons.
+   The real <a> (text, avatar, link) stays; a transparent canvas behind its text draws the cream goo body. */
+[data-venom] { position: relative; isolation: isolate; z-index: 3; }
+.venom-canvas { position: absolute; z-index: -1; display: block; pointer-events: none; }
+
+/* once the canvas has drawn its first frame, the CSS background steps aside (no flash, no double layer) */
+[data-venom].venom-on,
+[data-venom].venom-on:hover { background: transparent !important; border-radius: 999px; transform: none; }
+
+/* while the rendered 3D hand stands in for the pointer, hide the OS cursor and the site's own cursor */
+html.venom-engaged, html.venom-engaged * { cursor: none !important; }
+html.venom-engaged .cursor { opacity: 0 !important; }
+
+/* optional jet-black body (data-venom-tone="black"): light label on dark goo */
+[data-venom][data-venom-tone="black"].venom-on { color: var(--cream) !important; }
+[data-venom][data-venom-tone="black"].venom-on .avatar--btn { background: var(--cream); color: #0a0a0a; }
