@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harsh — Websites, Apps &amp; AI</title>
+<meta name="description" content="Hey, I'm Harsh. I build websites, apps and AI products that convert, simplify and scale. Currently based in India, working with teams worldwide.">
+  <link rel="stylesheet" href="css/styles.css?v=3">
+</head>
+<body>
+  <div class="top-beam" aria-hidden="true"></div>
+
+  <!-- Persistent Top-Left Diagonal Electric Neon Ribbon -->
+  <div class="warning-tape" id="warningTape" role="button" tabindex="0" aria-label="Available for work — trigger glitch pulse">
+    <div class="warning-tape__track" aria-hidden="true">
+      <span class="warning-tape__item">AVAILABLE!</span>
+      <span class="warning-tape__item">×͜× HARSH</span>
+      <span class="warning-tape__item">AVAILABLE!</span>
+      <span class="warning-tape__item">×͜× HARSH</span>
+      <span class="warning-tape__item">AVAILABLE!</span>
+      <span class="warning-tape__item">×͜× HARSH</span>
+      <span class="warning-tape__item">AVAILABLE!</span>
+      <span class="warning-tape__item">×͜× HARSH</span>
+      <span class="warning-tape__item">AVAILABLE!</span>
+      <span class="warning-tape__item">×͜× HARSH</span>
+    </div>
+  </div>
+
+  <!-- Persistent Top-Right Header & Navigation -->
+  <header class="site-header" aria-label="Primary">
+    <a class="brand-pill" href="mailto:hello.harshweb@gmail.com" title="Email Harsh">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>×͜× HARSH · AVAILABLE</span>
+    </a>
+    <nav class="site-nav">
+      <button type="button" class="site-nav__link" id="navProjects">Projects</button>
+      <button type="button" class="site-nav__link" data-jump="0.37">Expertise</button>
+      <button type="button" class="site-nav__link" data-jump="0.72">About</button>
+      <button type="button" class="site-nav__link" data-jump="1.00" data-open-contact="1">Contact</button>
+    </nav>
+  </header>
+
+  <!-- Persistent Floating Astral Die-Cut Sticker (Draggable!) -->
+  <div class="sticker-astral" id="astralSticker" title="Drag me">
+    <img src="assets/sticker_astral.webp" alt="Levitating astral figure vinyl sticker" width="420" height="397" draggable="false">
+  </div>
+
+  <!-- Persistent Bottom-Right Harsh Cream Oval Vinyl Sticker -->
+  <button type="button" class="sticker-nosub" id="nosubSticker" aria-label="Idea to Launch — trigger glitch pulse">
+    <svg viewBox="0 0 260 94" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <ellipse cx="130" cy="47" rx="127" ry="44" fill="#5cc8ff"/>
+      <ellipse cx="130" cy="47" rx="122" ry="39" fill="#f0e5c4" stroke="#050505" stroke-width="4.2"/>
+      <ellipse cx="130" cy="47" rx="115" ry="32" fill="none" stroke="#050505" stroke-width="1.8"/>
+      <text x="130" y="56" text-anchor="middle" fill="#050505"
+            font-family="Impact, 'Arial Narrow', 'Helvetica Neue', sans-serif"
+            font-weight="900" font-size="30" letter-spacing="0.4"
+            textLength="198" lengthAdjust="spacingAndGlyphs">IDEA → LAUNCH</text>
+      <text x="130" y="71" text-anchor="middle" fill="#143a7a"
+            font-family="Arial, sans-serif" font-weight="800" font-size="6.4" letter-spacing="1.7">HARSH · DETAILS INCLUDED</text>
+    </svg>
+  </button>
+
+  <!-- Interactive Cursor Sticker Trail Layer -->
+  <div class="trail-layer" id="trailLayer" aria-hidden="true"></div>
+
+  <!-- Act 4: LET'S TALK // HARSH Retro Terminal Modal -->
+  <div class="feedback-wrap" id="feedbackWrap" aria-hidden="true">
+    <section class="feedback-card" id="feedbackCard" role="dialog" aria-labelledby="feedbackTitle">
+      <button type="button" class="feedback-close" id="feedbackClose" aria-label="Close contact terminal">[X]</button>
+      <h2 class="feedback-title" id="feedbackTitle">LET'S BUILD TOGETHER</h2>
+      <p class="feedback-meta">HELLO.HARSHWEB@GMAIL.COM · INDIA → WORLDWIDE · CURRENTLY TAKING ON NEW PROJECTS · FOLLOW: COMING SOON</p>
+      <div class="service-chips" role="group" aria-label="Project type">
+        <button type="button" class="service-chip is-on" data-service="Website">Websites</button>
+        <button type="button" class="service-chip" data-service="App">Web &amp; Mobile Apps</button>
+        <button type="button" class="service-chip" data-service="AI">AI Integration</button>
+      </div>
+      <form class="feedback-form" id="feedbackForm" novalidate>
+        <input class="feedback-field" type="text" name="name" id="fbName" placeholder="YOUR NAME" autocomplete="name" required>
+        <input class="feedback-field" type="email" name="email" id="fbEmail" placeholder="NAME@DOMAIN.COM" autocomplete="email" required>
+        <textarea class="feedback-field feedback-textarea" name="message" id="fbMessage" placeholder="PROJECT IDEA, TIMELINE OR STACK..."></textarea>
+        <button type="submit" class="feedback-submit" id="fbSubmit">LAUNCH TRANSMISSION</button>
+        <p class="feedback-status" id="fbStatus" role="status" aria-live="polite"></p>
+      </form>
+      <div class="feedback-links">
+        <a href="mailto:hello.harshweb@gmail.com">EMAIL DIRECT ↗</a>
+        <button type="button" id="openProjectsFromModal">FEATURED [09] ↗</button>
+      </div>
+    </section>
+    <button type="button" class="feedback-reopen" id="feedbackReopen">[ LET'S TALK // HARSH ]</button>
+    <p class="footer-credit">© 2026 ×͜× HARSH · IDEA TO LAUNCH · DETAILS INCLUDED</p>
+  </div>
+
+  <!-- Interactive Featured Projects Showcase Modal (All 9 projects) -->
+  <div class="projects-modal" id="projectsModal" aria-hidden="true" role="dialog" aria-labelledby="projectsModalTitle">
+    <div class="projects-sheet">
+      <div class="projects-head">
+        <h2 class="projects-head__title" id="projectsModalTitle">[ FEATURED PROJECTS <span>01 / 09</span> ]</h2>
+        <div class="projects-filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-btn is-active" data-filter="all">All (9)</button>
+          <button type="button" class="filter-btn" data-filter="web">Websites</button>
+          <button type="button" class="filter-btn" data-filter="apps">Apps</button>
+          <button type="button" class="filter-btn" data-filter="ai">AI</button>
+        </div>
+        <button type="button" class="projects-close" id="projectsClose" aria-label="Close projects">[X]</button>
+      </div>
+      <div class="projects-body">
+        <div class="pdetail" id="projectDetail" hidden>
+          <button type="button" class="pdetail__back" id="projectDetailBack">← ALL PROJECTS</button>
+          <article class="pdetail__item" id="pd-nova" hidden>
+            <h3 class="pdetail__title">NOVA</h3>
+            <p class="pdetail__lede">A dashboard that turns messy product data into decisions a small team can actually make.</p>
+            <div class="pdetail__meta"><div><span>Client</span><p>Nova Analytics</p></div><div><span>Services</span><p>UI/UX Design,<br>Front-End Development</p></div><div><span>Type</span><p>SaaS Web App</p></div></div>
+            <img class="pdetail__img" src="assets/projects/project-nova.webp" alt="Nova main screen" loading="lazy">
+            <section class="pdetail__sec"><h4>Introduction</h4><p>Nova's team was making product decisions from screenshots pasted into Slack. Numbers lived in five different tools, and nobody trusted the same source twice.</p><p>The goal was a single place where a founder, an ops lead and an engineer could all look at the same truth — and act on it in under a minute.</p></section>
+            <section class="pdetail__sec"><h4>Goals</h4><ul><li>Put every core metric in one place</li><li>Let non-technical founders self-serve without a data team</li><li>Stay usable on a 13-inch laptop screen</li><li>Load a full dashboard in under a second</li><li>Stay white-label ready for resale</li></ul></section>
+            <section class="pdetail__sec"><h4>Target audience</h4><ul><li>Seed-stage founders (28–45)</li><li>Operations leads who live in spreadsheets</li><li>Engineers who need raw numbers, not summaries</li></ul></section>
+            <section class="pdetail__sec"><h4>Approach</h4><p>I started with five customer interviews and mapped the three questions every user opened the dashboard to answer. Everything else moved one level down.</p><p><strong>Density with breathing room</strong> was the core design tension: enough data for power users, clear enough for someone opening it for the first time.</p><p>On the build side I wrote the component library first, then the screens, so every chart, table and filter shared one visual language and one performance budget.</p></section>
+            <section class="pdetail__sec"><h4>Design</h4><p>Dark-first interface with a light mode for daytime screens</p><p>A saved-views system so each person opens to their own numbers</p><p>Charts built on a shared token set — no library defaults anywhere</p></section>
+            <section class="pdetail__sec"><h4>Deliverables</h4><ul><li>Design system and component library</li><li>Responsive dashboard layouts (desktop, tablet, mobile)</li><li>Front-end build in React + TypeScript</li><li>Chart framework and reusable data hooks</li><li>Documentation for the in-house team</li></ul></section>
+            <section class="pdetail__sec"><h4>Stack</h4><p>React, TypeScript, Node.js, PostgreSQL, Recharts, Vercel</p></section>
+          </article>
+          <article class="pdetail__item" id="pd-aria" hidden>
+            <h3 class="pdetail__title">ARIA</h3>
+            <p class="pdetail__lede">An AI support agent that answers most tickets before a human ever sees them.</p>
+            <div class="pdetail__meta"><div><span>Client</span><p>Aria Systems</p></div><div><span>Services</span><p>AI Integration,<br>Full-Stack Development</p></div><div><span>Type</span><p>AI Product</p></div></div>
+            <img class="pdetail__img" src="assets/projects/project-aria.webp" alt="Aria main screen" loading="lazy">
+            <section class="pdetail__sec"><h4>Introduction</h4><p>Aria's support team was drowning. The same fifteen questions made up most of the queue, and first-response time was measured in days, not minutes.</p><p>I built an AI agent that answers from their own documentation, escalates when it is unsure, and shows its work in an admin panel the team actually controls.</p></section>
+            <section class="pdetail__sec"><h4>Goals</h4><ul><li>Cut first-response time to under a minute</li><li>Keep every answer grounded in real documentation</li><li>Escalate to a human gracefully, with context</li><li>Give the team visibility into accuracy and gaps</li><li>Ship inside their existing helpdesk workflow</li></ul></section>
+            <section class="pdetail__sec"><h4>Target audience</h4><ul><li>Support agents handling 200+ tickets a day</li><li>Customers expecting an instant answer</li><li>The ops lead responsible for tone and accuracy</li></ul></section>
+            <section class="pdetail__sec"><h4>Approach</h4><p>Retrieval first, model second. The agent searches their docs, cites the source, and refuses to answer when confidence is low — which is exactly what makes it trustworthy in production.</p><p><strong>An eval harness</strong> runs a set of real historical questions on every prompt change, so improvements are measured instead of guessed.</p><p>The interface streams answers token by token so the product feels fast even when the model is thinking.</p></section>
+            <section class="pdetail__sec"><h4>Design</h4><p>A chat surface that inherits the host site's typography</p><p>Confidence indicator and source chips under every answer</p><p>Admin dashboard: transcripts, gaps, escalation rules</p></section>
+            <section class="pdetail__sec"><h4>Deliverables</h4><ul><li>Chat widget and embeddable API</li><li>Retrieval pipeline over their documentation</li><li>Admin dashboard and analytics</li><li>Evaluation harness and prompt versioning</li><li>Deployment, monitoring and handover docs</li></ul></section>
+            <section class="pdetail__sec"><h4>Stack</h4><p>Next.js, OpenAI, Vector search, Node.js, Redis, Vercel</p></section>
+          </article>
+          <article class="pdetail__item" id="pd-cadence" hidden>
+            <h3 class="pdetail__title">CADENCE</h3>
+            <p class="pdetail__lede">A website built for a seed round — clear story, fast pages and a demo that sells itself.</p>
+            <div class="pdetail__meta"><div><span>Client</span><p>Cadence</p></div><div><span>Services</span><p>Website Design,<br>Development, Motion</p></div><div><span>Type</span><p>Marketing Website</p></div></div>
+            <img class="pdetail__img" src="assets/projects/project-cadence.webp" alt="Cadence main screen" loading="lazy">
+            <section class="pdetail__sec"><h4>Introduction</h4><p>Cadence was raising a seed round with a product most investors had never seen. The old site explained the technology; it never explained why anyone should care.</p><p>I rewrote the story before touching a single pixel, then built a site that gets to the point in ten seconds and feels like the product it is selling.</p></section>
+            <section class="pdetail__sec"><h4>Goals</h4><ul><li>Explain the product in the first screen</li><li>Convert founders, investors and early customers</li><li>Collect waitlist signups</li><li>Load in under one second on 4G</li><li>Look premium without looking generic</li></ul></section>
+            <section class="pdetail__sec"><h4>Target audience</h4><ul><li>Seed and Series A investors</li><li>Technical founders evaluating the tool</li><li>Early adopters joining the waitlist</li></ul></section>
+            <section class="pdetail__sec"><h4>Approach</h4><p>Narrative first. I mapped the site to the questions people actually ask — what is it, who is it for, why now, what does it cost me — and cut everything that answered none of them.</p><p><strong>Motion with a job to do:</strong> every animation either explains the product or reinforces hierarchy. No decoration for its own sake.</p><p>A strict performance budget kept the site under 1s on 4G, which matters more than any effect when an investor opens it on a phone.</p></section>
+            <section class="pdetail__sec"><h4>Design</h4><p>Oversized editorial typography with a two-colour system</p><p>Scroll-linked product demo instead of a static screenshot</p><p>A waitlist flow with server-side validation</p></section>
+            <section class="pdetail__sec"><h4>Deliverables</h4><ul><li>Positioning and website copy</li><li>Six responsive page designs</li><li>Front-end build with motion system</li><li>CMS setup for the team</li><li>Analytics, SEO and handover</li></ul></section>
+            <section class="pdetail__sec"><h4>Stack</h4><p>Next.js, Motion, Headless CMS, Tailwind, Vercel</p></section>
+          </article>
+          <article class="pdetail__item" id="pd-fitloop" hidden>
+            <h3 class="pdetail__title">FITLOOP</h3>
+            <p class="pdetail__lede">A fitness app that keeps people coming back in week three, not just week one.</p>
+            <div class="pdetail__meta"><div><span>Client</span><p>Fitloop</p></div><div><span>Services</span><p>Mobile UI/UX,<br>App Development</p></div><div><span>Type</span><p>Mobile App</p></div></div>
+            <img class="pdetail__img" src="assets/projects/project-fitloop.webp" alt="Fitloop main screen" loading="lazy">
+            <section class="pdetail__sec"><h4>Introduction</h4><p>Most fitness apps are abandoned within a fortnight. Fitloop wanted the opposite: a product that felt good enough to open on a bad day.</p><p>I designed and built the core experience — logging, streaks, progress — around one rule: it must take under five seconds to log a workout.</p></section>
+            <section class="pdetail__sec"><h4>Goals</h4><ul><li>Sub-five-second workout logging</li><li>Habit loops that survive a missed day</li><li>Full offline support in the gym</li><li>60fps animations on mid-range Android</li><li>Store-ready build and assets</li></ul></section>
+            <section class="pdetail__sec"><h4>Target audience</h4><ul><li>People training 2–4 times a week</li><li>Beginners who need guidance, not a spreadsheet</li><li>Returning athletes tracking consistent progress</li></ul></section>
+            <section class="pdetail__sec"><h4>Approach</h4><p>I stripped the logging flow from nine taps to two, then tested it with real users mid-workout — gloves on, music playing, one hand free.</p><p><strong>Streaks that forgive:</strong> the reward system flexes instead of resetting, because punishing a missed day is how apps lose users.</p><p>Everything syncs in the background, so the app is fully usable with no signal and reconciles when the phone comes back online.</p></section>
+            <section class="pdetail__sec"><h4>Design</h4><p>A single progress ring as the home-screen anchor</p><p>Big touch targets and haptic feedback while moving</p><p>A light and a dark theme that both pass contrast checks</p></section>
+            <section class="pdetail__sec"><h4>Deliverables</h4><ul><li>End-to-end product design</li><li>React Native application</li><li>Offline sync layer</li><li>App Store and Play Store submission assets</li><li>Analytics and crash reporting</li></ul></section>
+            <section class="pdetail__sec"><h4>Stack</h4><p>React Native, Expo, Supabase, Reanimated, TypeScript</p></section>
+          </article>
+          <article class="pdetail__item" id="pd-brew" hidden>
+            <h3 class="pdetail__title">BREW &AMP; CO.</h3>
+            <p class="pdetail__lede">A coffee store that sells subscriptions while the shop is closed.</p>
+            <div class="pdetail__meta"><div><span>Client</span><p>Brew &amp; Co.</p></div><div><span>Services</span><p>E-commerce Build,<br>Conversion Optimisation</p></div><div><span>Type</span><p>Online Store</p></div></div>
+            <img class="pdetail__img" src="assets/projects/project-brew.webp" alt="Brew & Co. main screen" loading="lazy">
+            <section class="pdetail__sec"><h4>Introduction</h4><p>Brew &amp; Co. had great coffee and a website that leaked customers at checkout. Mobile traffic was 78% of visits and 22% of orders.</p><p>I rebuilt the store around the mobile buyer: fewer steps, faster pages, and a subscription option placed exactly where the decision happens.</p></section>
+            <section class="pdetail__sec"><h4>Goals</h4><ul><li>Make checkout work on a phone in one hand</li><li>Turn one-time buyers into subscribers</li><li>Get product pages under a second</li><li>Rank for local coffee searches</li><li>Give the team control without a developer</li></ul></section>
+            <section class="pdetail__sec"><h4>Target audience</h4><ul><li>Home brewers buying monthly</li><li>Local customers ordering for pickup</li><li>Gift buyers who need it fast and simple</li></ul></section>
+            <section class="pdetail__sec"><h4>Approach</h4><p>I recorded real sessions and found three drop-off points: shipping costs appearing late, a four-step checkout, and product pages that loaded after people had scrolled.</p><p><strong>Subscriptions on the product card</strong> — not buried on a second page — moved recurring revenue from an afterthought to the default choice.</p><p>Everything is editable by the shop team: collections, bundles, banners and email flows.</p></section>
+            <section class="pdetail__sec"><h4>Design</h4><p>Warm, editorial product pages with real photography</p><p>One-page checkout with costs visible from the start</p><p>Bundle builder for grind, size and roast</p></section>
+            <section class="pdetail__sec"><h4>Deliverables</h4><ul><li>Store design and theme build</li><li>Checkout and subscription setup</li><li>Product photography direction</li><li>SEO, analytics and email flows</li><li>Team training and documentation</li></ul></section>
+            <section class="pdetail__sec"><h4>Stack</h4><p>Shopify, Liquid, Tailwind, Klaviyo, GA4</p></section>
+          </article>
+          <article class="pdetail__item" id="pd-vision" hidden>
+            <h3 class="pdetail__title">VISION</h3>
+            <p class="pdetail__lede">A dashboard that makes computer vision output readable by people who are not engineers.</p>
+            <div class="pdetail__meta"><div><span>Client</span><p>Vision Labs</p></div><div><span>Services</span><p>AI Integration,<br>Dashboard Development</p></div><div><span>Type</span><p>AI Dashboard</p></div></div>
+            <img class="pdetail__img" src="assets/projects/project-vision.webp" alt="Vision main screen" loading="lazy">
+            <section class="pdetail__sec"><h4>Introduction</h4><p>Vision Labs ran detection models that worked well and were impossible to operate. Results scrolled past in a log file that only an ML engineer could read.</p><p>I built an interface where an operations team can watch detections live, adjust thresholds, review flagged moments and export evidence — without touching code.</p></section>
+            <section class="pdetail__sec"><h4>Goals</h4><ul><li>Surface live detection results in real time</li><li>Let operators tune confidence without a deploy</li><li>Make review and export a two-click job</li><li>Keep latency low on continuous video</li><li>Show model health over time</li></ul></section>
+            <section class="pdetail__sec"><h4>Target audience</h4><ul><li>Operations teams monitoring sites daily</li><li>ML engineers who need a control surface</li><li>Managers who review weekly trends</li></ul></section>
+            <section class="pdetail__sec"><h4>Approach</h4><p>The interface had to be honest about uncertainty, so every detection carries a confidence value the operator can see and move.</p><p><strong>Latency was the budget:</strong> overlays render on the client while inference stays on the server, which keeps the video smooth without faking results.</p><p>Review mode turns the live feed into a searchable timeline, so a week of footage becomes a few minutes of reading.</p></section>
+            <section class="pdetail__sec"><h4>Design</h4><p>A live canvas with adjustable confidence thresholds</p><p>Timeline scrubber with flagged-event markers</p><p>Model health panel: drift, accuracy, uptime</p></section>
+            <section class="pdetail__sec"><h4>Deliverables</h4><ul><li>Dashboard design system</li><li>Real-time front-end build</li><li>Streaming API integration</li><li>Review, tagging and export flows</li><li>Monitoring and alerting setup</li></ul></section>
+            <section class="pdetail__sec"><h4>Stack</h4><p>React, Python, FastAPI, WebGL, Redis, Docker</p></section>
+          </article>
+          <article class="pdetail__item" id="pd-salad" hidden>
+            <h3 class="pdetail__title">CRUCIAL SALAD</h3>
+            <p class="pdetail__lede">Fresh salad delivery website built for Hadapsar, Pune.</p>
+            <div class="pdetail__meta"><div><span>Project</span><p>Crucial Healthy Salad — Home</p></div><div><span>Type</span><p>Website, E-commerce</p></div></div>
+            <img class="pdetail__img" src="assets/projects/work-salad-home.webp" alt="Crucial Salad preview" loading="lazy">
+          </article>
+          <article class="pdetail__item" id="pd-salad-story" hidden>
+            <h3 class="pdetail__title">SALAD STORY</h3>
+            <p class="pdetail__lede">The brand story page for Crucial Healthy Salad.</p>
+            <div class="pdetail__meta"><div><span>Project</span><p>Crucial Healthy Salad — Our Story</p></div><div><span>Type</span><p>Website, Content</p></div></div>
+            <img class="pdetail__img" src="assets/projects/work-salad-story.webp" alt="Salad Story preview" loading="lazy">
+          </article>
+          <article class="pdetail__item" id="pd-gallery3d" hidden>
+            <h3 class="pdetail__title">3D GALLERY</h3>
+            <p class="pdetail__lede">An immersive dark 3D interactive image gallery.</p>
+            <div class="pdetail__meta"><div><span>Project</span><p>3D image gallery</p></div><div><span>Type</span><p>Website, Motion</p></div></div>
+            <img class="pdetail__img" src="assets/projects/work-gallery3d.webp" alt="3D Gallery preview" loading="lazy">
+          </article>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
+          <div class="pcard" role="button" tabindex="0" data-cat="apps" data-project="nova">
+            <div class="pcard__media">
+              <span class="pcard__num">01</span>
+              <img src="assets/projects/project-nova.webp" alt="Nova analytics dashboard interface" loading="lazy">
+            </div>
+            <div class="pcard__info">
+              <div class="pcard__name"><span>NOVA</span><span class="pcard__arrow">→</span></div>
+              <p class="pcard__desc">Analytics dashboard that turns messy data into clear decisions so founders run the numbers themselves.</p>
+              <p class="pcard__desc">CLIENT: NOVA ANALYTICS · UI/UX DESIGN, FRONT-END DEV · STACK: REACT, TYPESCRIPT, NODE.JS, POSTGRESQL, RECHARTS, VERCEL</p>
+              <div class="pcard__tags"><span class="pcard__tag">SaaS Web App</span><span class="pcard__tag">React</span><span class="pcard__tag">Design System</span></div>
+            </div>
+          </div>
+          <div class="pcard" role="button" tabindex="0" data-cat="ai" data-project="aria">
+            <div class="pcard__media">
+              <span class="pcard__num">02</span>
+              <img src="assets/projects/project-aria.webp" alt="Aria AI assistant interface" loading="lazy">
+            </div>
+            <div class="pcard__info">
+              <div class="pcard__name"><span>ARIA</span><span class="pcard__arrow">→</span></div>
+              <p class="pcard__desc">AI support assistant that answers customers in seconds — cut first-response time by 80%.</p>
+              <p class="pcard__desc">CLIENT: ARIA SYSTEMS · AI INTEGRATION, FULL-STACK DEV · STACK: NEXT.JS, OPENAI, VECTOR SEARCH, NODE.JS, REDIS, VERCEL</p>
+              <div class="pcard__tags"><span class="pcard__tag">AI Product</span><span class="pcard__tag">Next.js</span><span class="pcard__tag">LLM</span></div>
+            </div>
+          </div>
+          <div class="pcard" role="button" tabindex="0" data-cat="web" data-project="cadence">
+            <div class="pcard__media">
+              <span class="pcard__num">03</span>
+              <img src="assets/projects/project-cadence.webp" alt="Cadence startup marketing website" loading="lazy">
+            </div>
+            <div class="pcard__info">
+              <div class="pcard__name"><span>CADENCE</span><span class="pcard__arrow">→</span></div>
+              <p class="pcard__desc">Investor-ready website for an AI startup, built to raise and convert.</p>
+              <p class="pcard__desc">CLIENT: CADENCE · WEBSITE DESIGN, DEVELOPMENT, MOTION · STACK: NEXT.JS, MOTION, HEADLESS CMS, TAILWIND, VERCEL</p>
+              <div class="pcard__tags"><span class="pcard__tag">Website</span><span class="pcard__tag">Next.js</span><span class="pcard__tag">Motion</span></div>
+            </div>
+          </div>
+          <div class="pcard" role="button" tabindex="0" data-cat="apps" data-project="fitloop">
+            <div class="pcard__media">
+              <span class="pcard__num">04</span>
+              <img src="assets/projects/project-fitloop.webp" alt="Fitloop fitness app screens" loading="lazy">
+            </div>
+            <div class="pcard__info">
+              <div class="pcard__name"><span>FITLOOP</span><span class="pcard__arrow">→</span></div>
+              <p class="pcard__desc">Fitness app that keeps people coming back every week.</p>
+              <p class="pcard__desc">CLIENT: FITLOOP · MOBILE UI/UX, APP DEVELOPMENT · STACK: REACT NATIVE, EXPO, SUPABASE, REANIMATED, TYPESCRIPT</p>
+              <div class="pcard__tags"><span class="pcard__tag">Mobile App</span><span class="pcard__tag">React Native</span><span class="pcard__tag">UI</span></div>
+            </div>
+          </div>
+          <div class="pcard" role="button" tabindex="0" data-cat="web" data-project="brew">
+            <div class="pcard__media">
+              <span class="pcard__num">05</span>
+              <img src="assets/projects/project-brew.webp" alt="Brew & Co. coffee e-commerce website" loading="lazy">
+            </div>
+            <div class="pcard__info">
+              <div class="pcard__name"><span>BREW &amp; CO.</span><span class="pcard__arrow">→</span></div>
+              <p class="pcard__desc">Specialty coffee brand store that sells while you sleep.</p>
+              <p class="pcard__desc">CLIENT: BREW &amp; CO. · E-COMMERCE BUILD, CONVERSION OPTIMISATION · STACK: SHOPIFY, LIQUID, TAILWIND, KLAVIYO, GA4</p>
+              <div class="pcard__tags"><span class="pcard__tag">E-commerce</span><span class="pcard__tag">Shopify</span><span class="pcard__tag">CRO</span></div>
+            </div>
+          </div>
+          <div class="pcard" role="button" tabindex="0" data-cat="ai" data-project="vision">
+            <div class="pcard__media">
+              <span class="pcard__num">06</span>
+              <img src="assets/projects/project-vision.webp" alt="Vision computer vision platform" loading="lazy">
+            </div>
+            <div class="pcard__info">
+              <div class="pcard__name"><span>VISION</span><span class="pcard__arrow">→</span></div>
+              <p class="pcard__desc">Computer-vision platform for real-time object detection and insight.</p>
+              <p class="pcard__desc">CLIENT: VISION LABS · AI INTEGRATION, DASHBOARD DEVELOPMENT · STACK: REACT, PYTHON, FASTAPI, WEBGL, REDIS, DOCKER</p>
+              <div class="pcard__tags"><span class="pcard__tag">AI Dashboard</span><span class="pcard__tag">Python</span><span class="pcard__tag">WebGL</span></div>
+            </div>
+          </div>
+          <div class="pcard" role="button" tabindex="0" data-cat="web" data-project="salad">
+            <div class="pcard__media">
+              <span class="pcard__num">07</span>
+              <img src="assets/projects/work-salad-home.webp" alt="Crucial Healthy Salad website home page" loading="lazy">
+            </div>
+            <div class="pcard__info">
+              <div class="pcard__name"><span>CRUCIAL SALAD</span><span class="pcard__arrow">→</span></div>
+              <p class="pcard__desc">Fresh salad delivery website built for Hadapsar, Pune.</p>
+              <div class="pcard__tags"><span class="pcard__tag">Website</span><span class="pcard__tag">E-commerce</span></div>
+            </div>
+          </div>
+          <div class="pcard" role="button" tabindex="0" data-cat="web" data-project="salad-story">
+            <div class="pcard__media">
+              <span class="pcard__num">08</span>
+              <img src="assets/projects/work-salad-story.webp" alt="Crucial Healthy Salad Our Story page" loading="lazy">
+            </div>
+            <div class="pcard__info">
+              <div class="pcard__name"><span>SALAD STORY</span><span class="pcard__arrow">→</span></div>
+              <p class="pcard__desc">The brand storytelling experience for Crucial Healthy Salad.</p>
+              <div class="pcard__tags"><span class="pcard__tag">Website</span><span class="pcard__tag">Content</span></div>
+            </div>
+          </div>
+          <div class="pcard" role="button" tabindex="0" data-cat="web" data-project="gallery3d">
+            <div class="pcard__media">
+              <span class="pcard__num">09</span>
+              <img src="assets/projects/work-gallery3d.webp" alt="Dark 3D image gallery" loading="lazy">
+            </div>
+            <div class="pcard__info">
+              <div class="pcard__name"><span>3D GALLERY</span><span class="pcard__arrow">→</span></div>
+              <p class="pcard__desc">An immersive dark 3D interactive image gallery.</p>
+              <div class="pcard__tags"><span class="pcard__tag">Website</span><span class="pcard__tag">Motion</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="projects-foot">
+          <span>THE ARCHIVE — 40+ SCREENS, SITES &amp; BUILDS FROM THE LAST FEW YEARS. SOME SHIPPED, SOME STAYED AS IDEAS — ALL OF THEM TAUGHT ME SOMETHING.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll-Driven 4-Act Main Stage -->
+  <main class="scrolly" id="scrolly">
+    <div class="stage" id="stage">
+      <div class="bg-wall"></div>
+      <div class="bg-grid"></div>
+      <div class="bg-wall-act3" id="bgWallAct3"></div>
+      <div class="bg-floor" id="bgFloor"></div>
+      <div class="bg-grain"></div>
+
+      <!-- Dynamic cast ground shadow for Act 3 standing & skateboarding -->
+      <div class="ground-shadow" id="groundShadow"></div>
+
+      <!-- 3D Cyan-Masked Hooded Character Rig (Harsh Persona, Relit Neon Blue!) -->
+      <div class="char-stage" id="charStage">
+        <img class="char-pose char-pose--1 is-interactive" id="pose1" src="assets/pose_1_mask.webp?v=3"
+             alt="Harsh 3D character in cream hood and varsity bomber jacket wearing glowing cyan neon X-eyes stitched mask" decoding="async" fetchpriority="high">
+        <img class="char-pose char-pose--2" id="pose2" src="assets/pose_2_laptop_open.webp?v=3"
+             alt="Harsh 3D character in cream hood and varsity bomber jacket opening a sleek metallic laptop" decoding="async">
+        <img class="char-pose char-pose--3" id="pose3" src="assets/pose_3_laptop_type.webp?v=3"
+             alt="Harsh 3D character in cream hood and varsity bomber jacket coding on an open laptop" decoding="async">
+        <img class="char-pose char-pose--4" id="pose4" src="assets/pose_4_standing.webp?v=3"
+             alt="Full-body 3D character wearing cyan neon mask, cream hood, cream bomber jacket, black cargo pants, and Converse Run Star Motion high tops" decoding="async">
+        <img class="char-pose char-pose--5" id="pose5" src="assets/pose_5_skate_jump.webp?v=3"
+             alt="Full-body 3D character in cream hood and varsity bomber jacket performing a mid-air skateboard ollie" decoding="async">
+        <img class="char-pose char-pose--6" id="pose6" src="assets/pose_6_skate_ride.webp?v=3"
+             alt="Full-body 3D character in cream hood and varsity bomber jacket riding a skateboard" decoding="async">
+      </div>
+
+      <!-- Act 1: Giant Pixel Headline with Harsh's Exact Info & Custom Stickers -->
+      <div class="hero-headline-wrap" id="heroWrap">
+        <div class="hero-kicker">
+          <span class="hero-kicker__tag">×͜× HARSH</span>
+          <span>10+ PROJECTS SHIPPED &amp; LIVE</span>
+        </div>
+        <h1 class="hero-headline">
+          <span class="hero-line" id="heroLine1">WEBSITES</span>
+          <span class="hero-line hero-line--2" id="heroLine2">
+            <span>&amp; APPS</span>
+          </span>
+          <span class="hero-line hero-line--accent" id="heroLine3"><span id="heroWord3">&amp; AI</span><span class="hero-cursor" id="heroCursor" aria-hidden="true"></span></span>
+        </h1>
+        <p class="hero-sub">
+          Hey, I'm <strong>Harsh</strong>. I build websites, apps &amp; AI products that <strong>convert, simplify and scale</strong>.
+        </p>
+        <div class="hero-actions">
+          <button type="button" class="hero-btn hero-btn--cream" id="heroOpenProjects">VIEW PROJECTS [09] ↗</button>
+          <button type="button" class="hero-btn" data-jump="1.00" data-open-contact="1">LET'S TALK ↓</button>
+        </div>
+      </div>
+
+      <!-- Act 2: Scrolling Harsh Portfolio Manifesto  -->
+      <div class="manifesto-viewport" aria-label="Portfolio overview">
+        <div class="manifesto-block" id="manifestoBlock">
+          <span class="manifesto-label">[ WHAT I DO ]</span>
+          <p>
+            STUNNING WEBSITES,<br>
+            USEFUL APPS AND<br>
+            <span class="manifesto-accent">AI THAT ACTUALLY<br>WORKS,</span> CRAFTED FOR<br>
+            COMPANIES THAT CARE<br>
+            ABOUT EVERY DETAIL.
+          </p>
+          <p class="manifesto-dim">
+            FROM FIRST SKETCH TO LIVE PRODUCT — DESIGN, CODE AND EVERYTHING IN BETWEEN. WEBSITES, WEB APPS, MOBILE APPS &amp; AI INTEGRATIONS FOR STARTUPS, AGENCIES &amp; FOUNDERS.
+          </p>
+
+          <span class="manifesto-sep">---</span>
+
+          <span class="manifesto-label">[ FEATURED PROJECTS · 01–09 ]</span>
+          <ul class="manifesto-list">
+            <li><span class="manifesto-accent">01.</span> NOVA — SAAS ANALYTICS<br><span class="manifesto-dim">REACT · DESIGN SYSTEM</span></li>
+            <li><span class="manifesto-accent">02.</span> ARIA — AI ASSISTANT<br><span class="manifesto-dim">NEXT.JS · LLM · -80% RESPONSE</span></li>
+            <li><span class="manifesto-accent">03.</span> CADENCE — AI STARTUP SITE<br><span class="manifesto-dim">NEXT.JS · MOTION · BUILT TO RAISE</span></li>
+            <li><span class="manifesto-accent">04.</span> FITLOOP — FITNESS APP<br><span class="manifesto-dim">REACT NATIVE · MOBILE UI</span></li>
+            <li><span class="manifesto-accent">05.</span> BREW &amp; CO. — E-COMMERCE<br><span class="manifesto-dim">SHOPIFY · CRO</span></li>
+            <li><span class="manifesto-accent">06.</span> VISION — AI CV PLATFORM<br><span class="manifesto-dim">PYTHON · WEBGL · REAL-TIME</span></li>
+            <li><span class="manifesto-accent">07–09.</span> CRUCIAL SALAD &amp; 3D GALLERY<br><span class="manifesto-dim">40+ BUILDS IN FULL ARCHIVE</span></li>
+          </ul>
+
+          <span class="manifesto-sep">---</span>
+
+          <span class="manifesto-label">[ WHAT I DO BEST · TECH STACK ]</span>
+          <p class="manifesto-stack">
+            HTML · CSS · JAVASCRIPT · TYPESCRIPT · REACT · NEXT.JS · NODE.JS · PYTHON · REACT NATIVE · TAILWIND · POSTGRESQL · SUPABASE · FIGMA · OPENAI · LANGCHAIN · VERCEL
+          </p>
+          <p class="manifesto-dim">
+            END TO END — DESIGN IN FIGMA, BUILD IN REACT &amp; NEXT.JS, SHIP TO VERCEL, AND WIRE UP AI WHERE IT GENUINELY HELPS. SMALL TEAMS, FAST FEEDBACK, NO HAND-OFF GAPS.
+          </p>
+
+          <span class="manifesto-sep">---</span>
+
+          <span class="manifesto-label">[ RESULTS SPEAK LOUDER ]</span>
+          <blockquote class="manifesto-quote">
+            “HARSH REBUILT OUR MARKETING SITE IN THREE WEEKS AND IT LOOKS BETTER THAN ANYTHING OUR AGENCY PRODUCED. SIGNUPS WENT UP, AND I FINALLY STOPPED WORRYING ABOUT THE DETAILS — HE ALREADY HAD THEM.”
+            <cite>— RAHUL MEHTA · FOUNDER, CADENCE LABS</cite>
+          </blockquote>
+          <blockquote class="manifesto-quote">
+            “HE SHIPPED OUR DASHBOARD, OUR API AND AN AI SUMMARY FEATURE ON HIS OWN. CLEAN CODE, CLEAR UPDATES, ZERO DRAMA — OUR TEAM STILL USES THE COMPONENTS HE BUILT.”
+            <cite>— SARA KHAN · PRODUCT LEAD, NOVA ANALYTICS</cite>
+          </blockquote>
+          <blockquote class="manifesto-quote">
+            “WE CAME WITH A ROUGH IDEA AND A DEADLINE. HARSH CAME BACK WITH A PRODUCT THAT FELT FINISHED — THE AI ASSISTANT NOW ANSWERS 70% OF OUR SUPPORT TICKETS BY ITSELF.”
+            <cite>— DANIEL BROOKS · COO, ARIA SYSTEMS</cite>
+          </blockquote>
+
+          <span class="manifesto-sep">---</span>
+
+          <span class="manifesto-label">[ WHAT I DO BEST ]</span>
+          <p class="manifesto-stack">
+            WEB DEVELOPMENT · NEXT.JS · REACT · NODE.JS · UI/UX · LANDING PAGES · SAAS · MOBILE APPS · REACT NATIVE · AI INTEGRATION · LLM APPS · AUTOMATION · REST APIS · HEADLESS CMS · PERFORMANCE · SEO
+          </p>
+
+          <span class="manifesto-sep">---</span>
+
+          <span class="manifesto-label">[ CASE STUDIES · SELECTED WORK ]</span>
+          <ul class="manifesto-list">
+            <li><span class="manifesto-accent">1.</span> INVESTOR-READY WEBSITE THAT HELPED AN AI STARTUP RAISE<br><span class="manifesto-dim">WEBSITE · NEXT.JS · MOTION</span></li>
+            <li><span class="manifesto-accent">2.</span> DASHBOARD DESIGN THAT LETS FOUNDERS RUN THE NUMBERS THEMSELVES<br><span class="manifesto-dim">SAAS PRODUCT · REACT · DESIGN SYSTEM</span></li>
+            <li><span class="manifesto-accent">3.</span> AI SUPPORT AGENT THAT CUT FIRST-RESPONSE TIME BY 80%<br><span class="manifesto-dim">AI PRODUCT · LLM · NODE.JS</span></li>
+          </ul>
+
+          <span class="manifesto-sep">---</span>
+
+          <span class="manifesto-label">[ ABOUT ME ]</span>
+          <p>
+            I'M HARSH, A WEB DEVELOPER WHO CARES ABOUT THE <span class="manifesto-accent">DETAILS MOST PEOPLE NEVER NOTICE.</span>
+          </p>
+          <p class="manifesto-dim">
+            MY START — MY JOURNEY BEGAN WITH A CURIOSITY ABOUT HOW THINGS WORK ON THE INTERNET. ONE BROKEN HTML PAGE TURNED INTO A STACK OF SIDE PROJECTS, AND THOSE TURNED INTO REAL PRODUCTS FOR REAL PEOPLE.
+          </p>
+          <p class="manifesto-dim">
+            OVER THE YEARS I MOVED FROM BUILDING SIMPLE SITES TO SHIPPING FULL PRODUCTS — DASHBOARDS, MOBILE APPS AND AI FEATURES THAT PEOPLE RELY ON DAILY. I LIKE WORKING WITH COMPANIES THAT HAVE A STRONG POINT OF VIEW AND WANT THEIR PRODUCT TO FEEL CONSIDERED, FAST AND EFFORTLESS.
+          </p>
+          <p class="manifesto-dim">
+            OUTSIDE OF CODE, YOU'LL FIND ME SKETCHING INTERFACES, TESTING NEW AI TOOLS BEFORE ANYONE ASKS, AND COLLECTING WAY TOO MANY FONTS I'LL NEVER USE.
+          </p>
+          <p class="manifesto-dim">
+            TODAY MY FOCUS IS CLEAR: WEBSITES, APPS AND AI FOR COMPANIES THAT WANT DESIGN TO WORK AS HARD AS IT LOOKS GOOD. CURRENTLY BASED IN INDIA, WORKING WITH TEAMS WORLDWIDE.
+          </p>
+
+          <span class="manifesto-sep">---</span>
+
+          <span class="manifesto-label">[ SERVICES ]</span>
+          <p class="manifesto-stack">
+            WEBSITES &amp; LANDING PAGES · WEB &amp; MOBILE APPS · AI INTEGRATION &amp; AUTOMATION
+          </p>
+
+          <span class="manifesto-sep">---</span>
+
+          <p>
+            IDEA TO LAUNCH.<br>
+            <span class="manifesto-accent">DETAILS INCLUDED.</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Act 3: About Harsh Side Callout During Pullback & Skateboard Ollie -->
+      <div class="act3-callout" id="act3Callout" aria-hidden="true">
+        <p class="act3-callout__tag">[ ABOUT HARSH · ×͜× ]</p>
+        <p class="act3-callout__big">
+          BASED IN INDIA.
+          <span>SHIPPING WORLDWIDE.</span>
+        </p>
+        <p class="act3-callout__sub">
+          From one broken HTML page to 10+ live websites, mobile apps &amp; AI products. Currently taking on new projects.
+        </p>
+      </div>
+
+      <!-- Glitch Flash Slice Overlay -->
+      <div class="glitch-slices" aria-hidden="true"></div>
+    </div>
+  </main>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
