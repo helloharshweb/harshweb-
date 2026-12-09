@@ -15,13 +15,13 @@ harsh-portfolio/
 │   ├── press-start-2p.woff2          # Display pixel font
 │   └── silkscreen.woff2              # UI pixel font
 └── assets/
-    ├── pose_1_mask.webp              # Act 1 hero pose (blue/cyan rim-lit)
-    ├── pose_2_laptop_open.webp       # Act 2 laptop open pose
-    ├── pose_3_laptop_type.webp       # Act 2 laptop typing pose
-    ├── pose_4_standing.webp          # Act 3 standing pose
-    ├── pose_5_skate_jump.webp        # Act 3 skateboard ollie pose
-    ├── pose_6_skate_ride.webp        # Act 3 skateboard ride pose
-    ├── sticker_astral.webp           # Draggable floating sticker
+    ├── pose_1_mask.png              # Act 1 hero pose (blue/cyan rim-lit)
+    ├── pose_2_laptop_open.png       # Act 2 laptop open pose
+    ├── pose_3_laptop_type.png       # Act 2 laptop typing pose
+    ├── pose_4_standing.png          # Act 3 standing pose
+    ├── pose_5_skate_jump.png        # Act 3 skateboard ollie pose
+    ├── pose_6_skate_ride.png        # Act 3 skateboard ride pose
+    ├── sticker_astral.png           # Draggable floating sticker
     └── projects/
         ├── project-nova.webp
         ├── project-aria.webp
