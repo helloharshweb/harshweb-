@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Temporarily Closed — Harsh</title>
+<meta name="description" content="Harsh's website is temporarily closed and will be open again soon.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  /* ---- Edit these colours to match your site exactly ---- */
+  :root {
+    --bg: #ffffff;
+    --ink: #0e0e0e;
+    --accent: #19e6ff;
+    --muted: #555555;
+    --card: #ffffff;
+    --alert: #ff3b30;
+    --veil: 0.18;            /* white layer over the video (0 = none, 1 = fully white) */
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    height: 100vh; height: 100dvh;
+    overflow: hidden;                      /* page always fits the window */
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Space Mono", ui-monospace, Menlo, monospace;
+    text-transform: uppercase;
+    display: flex; flex-direction: column;
+    position: relative;
+    transition: background .3s, color .3s;
+  }
+  body > * { position: relative; z-index: 1; }
+
+  /* ---- background video ---- */
+  .bg { position: fixed; inset: 0; z-index: 0; }
+  .bg video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .bg::after { content: ""; position: absolute; inset: 0; background: var(--bg); opacity: var(--veil); transition: background .3s; }
+
+  /* film grain */
+  body::after {
+    content: ""; position: fixed; inset: 0; z-index: 50; pointer-events: none; opacity: .07; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+  /* ---- tickers ---- */
+  .tickers { position: relative; height: 62px; overflow: hidden; flex: none; }
+  .ticker { position: absolute; left: -5%; width: 110%; white-space: nowrap; overflow: hidden; font-weight: 700; font-size: 12px; letter-spacing: .08em; padding: 7px 0; }
+  .ticker.a { background: var(--ink); color: var(--accent); top: 4px; transform: rotate(-1deg); }
+  .ticker.b { background: var(--accent); color: #0e0e0e; top: 30px; transform: rotate(.8deg); }
+  .ticker div { display: inline-block; animation: scroll 30s linear infinite; }
+  .ticker.b div { animation-direction: reverse; animation-duration: 36s; }
+  @keyframes scroll { to { transform: translateX(-50%); } }
+
+  /* ---- header ---- */
+  header { flex: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 4vw; font-weight: 700; font-size: 14px; }
+  .right { display: flex; gap: 10px; align-items: center; }
+  .pill, .toggle {
+    border: 2px solid var(--ink); border-radius: 999px; padding: 5px 13px;
+    display: inline-flex; align-items: center; gap: 8px;
+    font: 700 12px "Space Mono", monospace; text-transform: uppercase;
+    background: var(--card); color: var(--ink);
+  }
+  .toggle { cursor: pointer; }
+  .toggle:hover { background: var(--accent); color: #0e0e0e; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--alert); animation: blink 1.4s infinite; }
+  @keyframes blink { 50% { opacity: .15; } }
+
+  /* ---- main (two columns on wide screens) ---- */
+  main {
+    flex: 1; min-height: 0;
+    display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 4vw;
+    padding: 0 5vw; overflow-y: auto;        /* only scrolls on extremely tiny windows */
+  }
+  .col { display: flex; flex-direction: column; gap: clamp(8px, 2vh, 18px); min-height: 0; }
+  .left { align-items: flex-start; text-align: left; }
+  .right-col { align-items: center; }
+  .tag { font-size: 12px; letter-spacing: .14em; color: var(--ink); background: var(--card); border: 2px solid var(--ink); padding: 3px 10px; }
+
+  h1 {
+    font-family: "Space Grotesk", Arial, sans-serif; font-weight: 700;
+    font-size: clamp(34px, min(8vw, 15vh), 124px); line-height: .94; letter-spacing: -.035em;
+  }
+  h1 .hl { display: inline-block; background: var(--accent); color: #0e0e0e; padding: 0 .12em; animation: glitch 5s steps(1) infinite; }
+  @keyframes glitch {
+    0%, 92%, 100% { transform: none; text-shadow: none; }
+    93% { transform: translate(-4px, 1px); text-shadow: 3px 0 #ff2d95, -3px 0 #fff; }
+    95% { transform: translate(4px, -2px); text-shadow: -3px 0 #ff2d95, 3px 0 #fff; }
+    97% { transform: translate(-2px, 0); text-shadow: 2px 0 #ff2d95; }
+  }
+  p.msg { max-width: 520px; font-size: 13px; line-height: 1.7; background: color-mix(in srgb, var(--card) 82%, transparent); border-left: 4px solid var(--accent); padding: 10px 14px; }
+  p.msg b { background: var(--ink); color: var(--bg); padding: 1px 6px; }
+
+  .count { display: none; gap: 8px; }
+  .count.on { display: flex; }
+  .count div { background: var(--ink); color: var(--accent); padding: 7px 10px; min-width: 58px; font: 700 22px "Space Grotesk", sans-serif; text-align: center; }
+  .count small { display: block; font: 400 9px "Space Mono", monospace; color: var(--bg); letter-spacing: .1em; }
+
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; background: var(--ink); color: var(--bg); text-decoration: none; cursor: pointer;
+    font: 700 12px "Space Mono", monospace; text-transform: uppercase; letter-spacing: .06em;
+    padding: 12px 20px; border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--accent);
+    transition: transform .15s, box-shadow .15s;
+  }
+  .btn:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--accent); }
+  .btn.alt { background: var(--card); color: var(--ink); }
+
+  /* sticker */
+  .sticker-wrap { perspective: 600px; }
+  .sticker {
+    height: min(30vh, 250px); width: auto; display: block;
+    transform: rotateY(var(--ry, 0deg)) rotateX(var(--rx, 0deg));
+    filter: drop-shadow(6px 8px 0 rgba(0,0,0,.2));
+    transition: transform .12s ease-out; animation: float 4s ease-in-out infinite;
+  }
+  @keyframes float { 50% { translate: 0 -10px; } }
+
+  /* status card */
+  .card { width: min(440px, 100%); background: var(--card); border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); text-align: left; font-size: 11px; }
+  .bar-label { padding: 9px 14px 6px; display: flex; justify-content: space-between; font-weight: 700; }
+  .bar { height: 12px; border: 2px solid var(--ink); margin: 0 14px 10px; overflow: hidden; background: var(--bg); position: relative; }
+  .bar i { position: absolute; inset: 0; width: 62%; background: repeating-linear-gradient(-45deg, var(--accent) 0 8px, var(--ink) 8px 16px); animation: load 2.2s ease-in-out infinite alternate; }
+  @keyframes load { from { width: 38%; } to { width: 78%; } }
+  .row { display: flex; justify-content: space-between; gap: 10px; padding: 8px 14px; border-top: 2px dashed color-mix(in srgb, var(--ink) 35%, transparent); }
+  .k { color: var(--muted); }
+  .v { font-weight: 700; text-align: right; }
+
+  footer { flex: none; padding: 9px 4vw; font-size: 11px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 2px solid var(--ink); background: color-mix(in srgb, var(--bg) 85%, transparent); }
+
+  /* ---- shorter windows: trim extras so everything still fits ---- */
+  @media (max-height: 760px) { .row.opt { display: none; } .tag { display: none; } }
+  @media (max-height: 640px) { .sticker-wrap, p.msg { display: none; } footer span:nth-child(2) { display: none; } }
+  @media (max-height: 520px) { .tickers { height: 34px; } .ticker.b { display: none; } .card { display: none; } .right-col { display: none; } main { grid-template-columns: 1fr; } }
+
+  /* ---- narrow / phone: single column ---- */
+  @media (max-width: 860px) {
+    main { grid-template-columns: 1fr; align-content: center; gap: clamp(10px, 2vh, 20px); padding: 0 6vw; }
+    .left { align-items: center; text-align: center; }
+    h1 { font-size: clamp(34px, min(13vw, 11vh), 90px); }
+    .actions { justify-content: center; }
+    .sticker { height: min(18vh, 150px); }
+    p.msg { border-left: 0; border-bottom: 4px solid var(--accent); }
+    .pill .t, .toggle .t { display: none; }
+    footer span:nth-child(2) { display: none; }
+  }
+  @media (max-width: 860px) and (max-height: 700px) { .sticker-wrap { display: none; } .row.opt { display: none; } }
+
+  @media (prefers-reduced-motion: reduce) { .ticker div, .sticker, .dot, h1 .hl, .bar i { animation: none; } }
+</style>
+</head>
+<body>
+
+<!-- Background video: keep block.mp4 in the same folder as this file -->
+<div class="bg" aria-hidden="true">
+  <video id="bgvid" autoplay muted loop playsinline preload="auto">
+    <source src="block.mp4" type="video/mp4">
+  </video>
+</div>
+
+<div class="tickers" aria-hidden="true">
+  <div class="ticker a"><div>
+    TEMPORARILY CLOSED ×͜× HARSH &nbsp;&nbsp; BACK SOON ×͜× HARSH &nbsp;&nbsp; TEMPORARILY CLOSED ×͜× HARSH &nbsp;&nbsp; BACK SOON ×͜× HARSH &nbsp;&nbsp;
+    TEMPORARILY CLOSED ×͜× HARSH &nbsp;&nbsp; BACK SOON ×͜× HARSH &nbsp;&nbsp; TEMPORARILY CLOSED ×͜× HARSH &nbsp;&nbsp; BACK SOON ×͜× HARSH &nbsp;&nbsp;
+  </div></div>
+  <div class="ticker b"><div>
+    RELOADING ×͜× IDEA → LAUNCH ×͜× DETAILS INCLUDED ×͜× RELOADING ×͜× IDEA → LAUNCH ×͜× DETAILS INCLUDED ×͜×
+    RELOADING ×͜× IDEA → LAUNCH ×͜× DETAILS INCLUDED ×͜× RELOADING ×͜× IDEA → LAUNCH ×͜× DETAILS INCLUDED ×͜×
+  </div></div>
+</div>
+
+<header>
+  <span>×͜× HARSH</span>
+  <div class="right">
+    <span class="pill"><i class="dot"></i> <span class="t">CLOSED FOR NOW</span><span class="t" style="display:none"></span></span>
+  </div>
+</header>
+
+<main>
+  <section class="col left">
+    <span class="tag">[ STATUS UPDATE ]</span>
+    <h1>TEMPORARILY<br><span class="hl">CLOSED.</span></h1>
+    <p class="msg">The site is taking a short break while I build something <b>better</b>. It'll be open again very soon — thanks for your patience.</p>
+
+    <!-- Countdown shows only if you set REOPEN_DATE in the script below -->
+    <div class="count" id="count">
+      <div><span id="d">00</span><small>DAYS</small></div>
+      <div><span id="h">00</span><small>HRS</small></div>
+      <div><span id="m">00</span><small>MIN</small></div>
+      <div><span id="s">00</span><small>SEC</small></div>
+    </div>
+
+    <div class="actions">
+      <a class="btn" href="mailto:hello.harshweb@gmail.com">EMAIL DIRECT ↗</a>
+      <button class="btn alt" id="copy" type="button">COPY EMAIL</button>
+    </div>
+  </section>
+
+  <section class="col right-col">
+    <div class="sticker-wrap">
+      <img class="sticker" id="sticker" src="https://harshdev.is-a.dev/assets/sticker_astral.png?v=5" alt="" onerror="this.style.display='none'">
+    </div>
+    <div class="card">
+      <div class="bar-label"><span>REOPENING…</span><span>SOON</span></div>
+      <div class="bar" role="progressbar" aria-label="Reopening soon"><i></i></div>
+      <div class="row"><span class="k">STATUS</span><span class="v">TEMPORARILY CLOSED</span></div>
+      <div class="row opt"><span class="k">BASED IN</span><span class="v">INDIA → WORLDWIDE</span></div>
+      <div class="row opt"><span class="k">LOCAL TIME (IST)</span><span class="v" id="clock">--:--:--</span></div>
+      <div class="row"><span class="k">REACH ME</span><span class="v">HELLO.HARSHWEB@GMAIL.COM</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 ×͜× HARSH</span>
+  <span>IDEA TO LAUNCH · DETAILS INCLUDED</span>
+  <span>BACK SOON</span>
+</footer>
+
+<script>
+  // Optional: set a reopening date to show a countdown, e.g. "2027-01-15T00:00:00+05:30"
+  var REOPEN_DATE = "";
+  var EMAIL = "hello.harshweb@gmail.com";
+
+  // Background video: hide if it can't load, pause for reduced-motion users
+  var vid = document.getElementById("bgvid");
+  vid.querySelector("source").addEventListener("error", function () { vid.parentNode.style.display = "none"; });
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce) { vid.removeAttribute("autoplay"); vid.pause(); }
+  else { var p = vid.play(); if (p && p.catch) p.catch(function () {}); }
+
+  // Live India time
+  var fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false });
+  var clock = document.getElementById("clock");
+  function tick() { clock.textContent = fmt.format(new Date()); }
+  tick(); setInterval(tick, 1000);
+
+  // Countdown
+  var target = REOPEN_DATE ? new Date(REOPEN_DATE).getTime() : NaN;
+  if (!isNaN(target)) {
+    document.getElementById("count").classList.add("on");
+    var pad = function (n) { return String(n).padStart(2, "0"); };
+    var run = function () {
+      var t = Math.max(0, target - Date.now());
+      document.getElementById("d").textContent = pad(Math.floor(t / 864e5));
+      document.getElementById("h").textContent = pad(Math.floor(t / 36e5) % 24);
+      document.getElementById("m").textContent = pad(Math.floor(t / 6e4) % 60);
+      document.getElementById("s").textContent = pad(Math.floor(t / 1e3) % 60);
+    };
+    run(); setInterval(run, 1000);
+  }
+
+  // Copy email
+  var copyBtn = document.getElementById("copy");
+  copyBtn.onclick = function () {
+    var done = function () { copyBtn.textContent = "COPIED ✓"; setTimeout(function () { copyBtn.textContent = "COPY EMAIL"; }, 1600); };
+    if (navigator.clipboard) { navigator.clipboard.writeText(EMAIL).then(done, function () { location.href = "mailto:" + EMAIL; }); }
+    else { location.href = "mailto:" + EMAIL; }
+  };
+
+  // Sticker tilts with the cursor
+  var st = document.getElementById("sticker");
+  if (!reduce) {
+    document.addEventListener("mousemove", function (e) {
+      var x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
+      st.style.setProperty("--ry", (x * 28) + "deg");
+      st.style.setProperty("--rx", (-y * 28) + "deg");
+    });
+  }
+</script>
+</body>
+</html>
